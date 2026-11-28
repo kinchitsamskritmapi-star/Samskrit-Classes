@@ -1,0 +1,2467 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मम भाषा संस्कृतम् | 10-Day Sanskrit Course - किञ्चित् संस्कृतम् अपि</title>
+    <meta name="description" content="Join the 10-day live interactive Sanskrit course 'मम भाषा संस्कृतम्' by Achary Rohit Sharma (3rd - 12th Dec 2026). Winter Offer ₹1699. Declare Sanskrit as your Mother Tongue in Census 2027!">
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/YBkLydyr/logo.jpg">
+    
+    <!-- Google Fonts: Rozha One & Noto Serif Devanagari for authentic Sanskrit elegance, Plus Jakarta Sans for clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        parchment: '#FFFFFF',
+                        parchmentDark: '#F2F9FC',
+                        earth: '#1B3B2B',
+                        earthLight: '#3E5A68',
+                        saffron: '#43A047',       /* Leaf Green (Primary) */
+                        forestGreen: '#2E7D32',   /* Deep Forest Green */
+                        terracotta: '#29B6F6',    /* Sky Blue (Primary) */
+                        deepSky: '#0288D1',       /* Deep Sky Blue */
+                        goldAccent: '#29B6F6',    /* Sky Blue Highlight */
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        devanagari: ['"Noto Serif Devanagari"', 'serif'],
+                        display: ['"Rozha One"', '"Noto Serif Devanagari"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Clean Pure White (#FFFFFF) & Brand Kit Leaf Green (#43A047) / Sky Blue (#29B6F6) Styling */
+        body {
+            background-color: #FFFFFF;
+            color: #1B3B2B;
+            background-image: radial-gradient(#29B6F61A 1px, transparent 1px);
+            background-size: 26px 26px;
+        }
+
+        .mandala-bg {
+            background-image: radial-gradient(circle at 88% 12%, rgba(41, 182, 246, 0.10) 0%, transparent 45%),
+                              radial-gradient(circle at 8% 85%, rgba(67, 160, 71, 0.09) 0%, transparent 45%);
+        }
+
+        .gold-border-glow {
+            box-shadow: 0 10px 28px -10px rgba(2, 136, 209, 0.10), 0 0 0 1px rgba(41, 182, 246, 0.25);
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px -12px rgba(46, 125, 50, 0.16), 0 0 0 1px rgba(67, 160, 71, 0.45);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFFFFF;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #43A047, #29B6F6);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-saffron selection:text-white">
+
+    <!-- Toast Notification Container (No alert() used anywhere) -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- =====================================================================
+         VIEW 1: PUBLIC STUDENT LANDING PAGE
+         ===================================================================== -->
+    <div id="public-view">
+
+    <!-- Top Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-terracotta/25 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+            <!-- Brand Identity with Exact Uploaded Logo Image As-Is -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white shadow-sm shrink-0 group-hover:scale-105 transition-transform flex items-center justify-center overflow-hidden">
+                    <img src="https://i.ibb.co/YBkLydyr/logo.jpg" alt="Kinchit Samskritam Api Logo" onerror="this.onerror=null; this.src='https://placehold.co/200x200/FFFFFF/2E7D32?text=KSA';" class="w-full h-full object-contain rounded-full">
+                </div>
+                <div>
+                    <span class="block font-devanagari text-base sm:text-lg font-extrabold tracking-wide bg-gradient-to-r from-forestGreen to-deepSky bg-clip-text text-transparent">किञ्चित् संस्कृतम् अपि</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-earthLight">
+                <a href="#details" class="hover:text-deepSky transition-colors">Schedule & Fee</a>
+                <a href="#outcomes" class="hover:text-deepSky transition-colors">Objectives</a>
+                <a href="#activities" class="hover:text-deepSky transition-colors">Activities</a>
+                <a href="#resources" class="hover:text-deepSky transition-colors">Resources</a>
+                <a href="#reviews" class="hover:text-deepSky transition-colors">Reviews</a>
+            </nav>
+
+            <!-- Action Buttons (Admin button removed from header as requested) -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="https://wa.me/919805948884?text=%E0%A4%A8%E0%A4%AE%E0%A5%8B%20%E0%A4%A8%E0%A4%AE%E0%A4%83%20Achary%20Rohit%20Sharma%20ji!%20I%20want%20to%20know%20more%20about%20the%2010-Day%20Sanskrit%20Course." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-green-50 border border-green-300 text-green-800 hover:bg-green-100 transition-colors text-xs font-bold" title="WhatsApp Enquiry">
+                    <i class="fa-brands fa-whatsapp text-green-600 text-sm"></i>
+                    <span>9805948884</span>
+                </a>
+                <button onclick="openShareModal()" class="p-2.5 sm:px-3.5 sm:py-2 rounded-xl border border-saffron/40 text-forestGreen hover:bg-saffron/10 transition-colors text-sm font-semibold flex items-center gap-1.5" title="Share Course">
+                    <i class="fa-solid fa-share-nodes text-deepSky"></i>
+                    <span class="hidden sm:inline">Share</span>
+                </button>
+                <a href="#register" class="px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-gradient-to-r from-forestGreen via-saffron to-deepSky text-white font-bold text-sm shadow-md hover:opacity-95 transition-all">
+                    Register Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative overflow-hidden mandala-bg bg-white pt-10 pb-14 sm:pt-16 sm:pb-20 border-b border-terracotta/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Column: Main Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <!-- Winter Offer Highlight Pill -->
+                    <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-parchmentDark border border-terracotta/40 text-forestGreen text-xs sm:text-sm font-bold tracking-wide shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-saffron animate-pulse"></span>
+                        <span>❄️ Winter Special Offer:</span>
+                        <span class="line-through text-earthLight/70 font-semibold">₹2500</span>
+                        <span class="text-deepSky font-extrabold text-sm sm:text-base">₹1699 Only</span>
+                    </div>
+
+                    <!-- Main Title & English Subtitle -->
+                    <div class="space-y-2">
+                        <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl text-earth tracking-tight leading-tight">
+                            मम भाषा संस्कृतम्
+                        </h1>
+                        <p class="font-devanagari text-xl sm:text-2xl font-bold bg-gradient-to-r from-forestGreen via-saffron to-deepSky bg-clip-text text-transparent">
+                            My Mother Tongue: Sanskrit
+                        </p>
+                    </div>
+
+                    <!-- Mentor & Course Description -->
+                    <p class="text-base sm:text-lg text-earthLight leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Join our <strong>10-Day Live Interactive Sanskrit Course</strong> with 
+                        <span class="text-forestGreen font-bold underline decoration-terracotta decoration-2 underline-offset-4">Achary Rohit Sharma</span>. 
+                        Speak Sanskrit naturally through stories, shlokas, songs, and joyful conversations.
+                    </p>
+
+                    <!-- Key Quick Badges -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 pt-1">
+                        <div class="bg-white border border-terracotta/30 shadow-sm rounded-2xl p-3 text-center">
+                            <i class="fa-regular fa-calendar-check text-deepSky text-lg mb-1"></i>
+                            <div class="text-xs text-earthLight">Dates (10 Days)</div>
+                            <div class="text-xs sm:text-sm font-bold text-earth">3rd – 12th Dec</div>
+                        </div>
+                        <div class="bg-white border border-saffron/30 shadow-sm rounded-2xl p-3 text-center">
+                            <i class="fa-regular fa-clock text-saffron text-lg mb-1"></i>
+                            <div class="text-xs text-earthLight">Timing (IST)</div>
+                            <div class="text-xs sm:text-sm font-bold text-earth">7:00 – 8:00 PM</div>
+                        </div>
+                        <div class="bg-white border border-terracotta/30 shadow-sm rounded-2xl p-3 text-center">
+                            <i class="fa-solid fa-indian-rupee-sign text-deepSky text-lg mb-1"></i>
+                            <div class="text-xs text-earthLight">Winter Offer</div>
+                            <div class="text-xs sm:text-sm font-bold text-forestGreen"><span class="line-through text-earthLight/70 text-[11px] mr-1">₹2500</span>₹1699</div>
+                        </div>
+                        <div class="bg-white border border-saffron/30 shadow-sm rounded-2xl p-3 text-center">
+                            <i class="fa-solid fa-users text-saffron text-lg mb-1"></i>
+                            <div class="text-xs text-earthLight">Eligibility</div>
+                            <div class="text-xs sm:text-sm font-bold text-earth">Ages 12+ Years</div>
+                        </div>
+                    </div>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a id="hero-gform-btn" href="#register" onclick="handleHeroRegisterClick(event)" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-forestGreen via-saffron to-deepSky text-white font-bold text-base shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-google text-white"></i>
+                            <span>Register Now • ₹1699</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-90"></i>
+                        </a>
+                        <a href="https://wa.me/919805948884?text=%E0%A4%A8%E0%A4%AE%E0%A5%8B%20%E0%A4%A8%E0%A4%AE%E0%A4%83%20Achary%20Rohit%20Sharma%20ji!%20I%20want%20to%20register%20for%20the%2010-Day%20Sanskrit%20Course%20(3rd%20-%2012th%20Dec)." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-white border-2 border-saffron/50 text-forestGreen font-bold text-base hover:bg-parchmentDark transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-saffron text-xl"></i>
+                            <span>WhatsApp: 9805948884</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Instructor Highlight Card with Achary Rohit Sharma Photo (0J8A0492.jpg) -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-gradient-to-br from-forestGreen via-[#256D4B] to-deepSky text-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-terracotta/40 overflow-hidden">
+                        <!-- Decorative Sanskrit Watermark -->
+                        <div class="absolute -right-6 -top-6 font-devanagari text-8xl text-white/10 select-none pointer-events-none font-bold">
+                            संस्कृतम्
+                        </div>
+
+                        <div class="relative z-10 flex flex-col items-center text-center space-y-4">
+                            <!-- Achary Rohit Sharma Photo -->
+                            <div class="relative">
+                                <div class="w-40 h-40 sm:w-44 sm:h-44 rounded-full p-1.5 bg-gradient-to-tr from-white via-terracotta to-saffron shadow-2xl">
+                                    <img src="https://i.ibb.co/gMLCsty9/rohit.jpg" alt="Achary Rohit Sharma" onerror="this.onerror=null; this.src='https://placehold.co/400x400/2E7D32/FFFFFF?text=Achary+Rohit+Sharma';" class="w-full h-full object-cover object-top rounded-full bg-white">
+                                </div>
+                                <span class="font-devanagari absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap px-3.5 py-1 rounded-full bg-white text-forestGreen text-xs font-extrabold shadow-md border border-terracotta/40">
+                                    किञ्चित् संस्कृतम् अपि
+                                </span>
+                            </div>
+
+                            <div class="pt-1">
+                                <span class="text-xs uppercase tracking-widest text-white/90 bg-white/15 px-3 py-0.5 rounded-full font-semibold">Course Mentor & Guide</span>
+                                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Achary Rohit Sharma</h2>
+                                <p class="text-xs sm:text-sm text-white/90 mt-1 flex items-center justify-center gap-1.5">
+                                    <i class="fa-brands fa-whatsapp text-white"></i>
+                                    <span>Direct Contact: +91 9805948884</span>
+                                </p>
+                            </div>
+
+                            <!-- Trust Metric Pill -->
+                            <div class="w-full bg-white/15 backdrop-blur-sm rounded-2xl p-4 border border-white/25 flex items-center justify-around">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">1800+</div>
+                                    <div class="text-xs text-white/85">Students Taught</div>
+                                </div>
+                                <div class="h-8 w-px bg-white/30"></div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">4.9 ★</div>
+                                    <div class="text-xs text-white/85">Learner Rating</div>
+                                </div>
+                                <div class="h-8 w-px bg-white/30"></div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">10 Days</div>
+                                    <div class="text-xs text-white/85">Live Immersion</div>
+                                </div>
+                            </div>
+
+                            <p class="font-devanagari text-sm text-white/95 italic pt-1">
+                                "सरलसंस्कृतं वदतु, भारतीयसंस्कृतिं संवर्धयतु।"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CAMPAIGN / PURPOSE BANNER (CENSUS 2027) -->
+    <section class="bg-gradient-to-r from-forestGreen via-saffron to-deepSky text-white py-6 px-4 shadow-inner">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-center text-center md:text-left gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center shrink-0 text-white text-2xl">
+                <i class="fa-solid fa-landmark-dome"></i>
+            </div>
+            <div>
+                <span class="inline-block text-xs uppercase tracking-widest bg-black/20 px-2.5 py-0.5 rounded-md text-white font-semibold mb-1">
+                    National Cultural Initiative • जनगणना २०२७
+                </span>
+                <p class="text-base sm:text-lg md:text-xl font-bold tracking-wide text-white">
+                    “Contribute to the Growth of Indian Culture — Declare ‘Sanskrit’ as Your Mother Tongue in Census 2027!”
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. COURSE DETAILS & SCHEDULE -->
+    <section id="details" class="py-14 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Batch Information</span>
+            <h2 class="font-devanagari text-3xl sm:text-4xl font-bold text-earth mt-1">Course Details & Schedule</h2>
+            <p class="text-earthLight text-sm sm:text-base mt-2">
+                Designed for absolute beginners—no prior knowledge of Sanskrit grammar or vocabulary is needed.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <!-- Dates -->
+            <div class="bg-white rounded-2xl p-5 gold-border-glow card-hover">
+                <div class="w-11 h-11 rounded-xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl mb-4">
+                    <i class="fa-solid fa-calendar-days"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-wider text-earthLight font-semibold">Course Dates</h3>
+                <p class="text-lg font-bold text-earth mt-1">3rd – 12th Dec 2026</p>
+                <p class="text-xs text-earthLight mt-1">10 Days, Daily Live Classes</p>
+            </div>
+
+            <!-- Timing -->
+            <div class="bg-white rounded-2xl p-5 gold-border-glow card-hover">
+                <div class="w-11 h-11 rounded-xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl mb-4">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-wider text-earthLight font-semibold">Class Timing</h3>
+                <p class="text-lg font-bold text-earth mt-1">7:00 PM – 8:00 PM</p>
+                <p class="text-xs text-earthLight mt-1">Indian Standard Time (IST)</p>
+            </div>
+
+            <!-- Duration -->
+            <div class="bg-white rounded-2xl p-5 gold-border-glow card-hover">
+                <div class="w-11 h-11 rounded-xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl mb-4">
+                    <i class="fa-solid fa-stopwatch"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-wider text-earthLight font-semibold">Course Duration</h3>
+                <p class="text-lg font-bold text-earth mt-1">10 Days (55m/day)</p>
+                <p class="text-xs text-earthLight mt-1">Focused & Interactive</p>
+            </div>
+
+            <!-- Course Fee (Winter Offer) -->
+            <div class="bg-white rounded-2xl p-5 gold-border-glow card-hover border-2 border-saffron/40">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-11 h-11 rounded-xl bg-saffron/15 text-forestGreen flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-terracotta/15 text-deepSky">Winter Offer</span>
+                </div>
+                <h3 class="text-xs uppercase tracking-wider text-earthLight font-semibold">Course Fee</h3>
+                <div class="flex items-baseline gap-2 mt-1">
+                    <span class="text-sm line-through text-earthLight/70 font-semibold">₹2500</span>
+                    <span class="text-xl font-extrabold text-forestGreen">₹1699</span>
+                </div>
+                <p class="text-xs text-earthLight mt-1">Complete 10-Day Kit Included</p>
+            </div>
+
+            <!-- Eligibility & Mode -->
+            <div class="bg-white rounded-2xl p-5 gold-border-glow card-hover sm:col-span-2 lg:col-span-1">
+                <div class="w-11 h-11 rounded-xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl mb-4">
+                    <i class="fa-solid fa-user-check"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-wider text-earthLight font-semibold">Eligibility & Mode</h3>
+                <p class="text-lg font-bold text-earth mt-1">Ages 12+ • Online</p>
+                <p class="text-xs text-earthLight mt-1">Live Zoom / Google Meet</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COURSE OBJECTIVES & LEARNING OUTCOMES -->
+    <section id="outcomes" class="py-14 sm:py-20 bg-parchmentDark/60 border-y border-saffron/15 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Purpose & Transformation</span>
+                <h2 class="font-devanagari text-3xl sm:text-4xl font-bold text-earth mt-1">Objectives & Learning Outcomes</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Objectives Card -->
+                <div class="bg-white rounded-3xl p-7 sm:p-9 gold-border-glow relative overflow-hidden">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-earth text-goldAccent flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-earth">Course Objectives</h3>
+                            <span class="text-xs text-terracotta font-semibold">उद्देश्यानि</span>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-6 h-6 rounded-full bg-saffron/20 text-terracotta flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">1</span>
+                            <p class="text-earthLight leading-relaxed">
+                                <strong class="text-earth">Build Conversational Confidence:</strong> Develop ease in basic daily Sanskrit conversation through joyful, interactive learning.
+                            </p>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-6 h-6 rounded-full bg-saffron/20 text-terracotta flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">2</span>
+                            <p class="text-earthLight leading-relaxed">
+                                <strong class="text-earth">Natural Listening & Speaking:</strong> Cultivate natural listening and speaking habits without fear or hesitation of complex grammar rules.
+                            </p>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-6 h-6 rounded-full bg-saffron/20 text-terracotta flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">3</span>
+                            <p class="text-earthLight leading-relaxed">
+                                <strong class="text-earth">Cultural Connection:</strong> Make Sanskrit engaging and relatable through stories, songs, shlokas, and everyday humour.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Learning Outcomes Card -->
+                <div class="bg-white rounded-3xl p-7 sm:p-9 gold-border-glow relative overflow-hidden">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-terracotta text-white flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-earth">Learning Outcomes</h3>
+                            <span class="text-xs text-terracotta font-semibold">अध्ययनफलानि</span>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3.5">
+                            <i class="fa-solid fa-circle-check text-saffron text-lg shrink-0 mt-1"></i>
+                            <p class="text-earthLight leading-relaxed">
+                                <strong class="text-earth">Speak Simple Sentences:</strong> Form clear sentences, ask and answer basic questions, and hold introductory conversations in Sanskrit.
+                            </p>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <i class="fa-solid fa-circle-check text-saffron text-lg shrink-0 mt-1"></i>
+                            <p class="text-earthLight leading-relaxed">
+                                <strong class="text-earth">Rich Everyday Vocabulary:</strong> Gain familiarity with practical words, greetings, daily actions, traditional shlokas, and stories.
+                            </p>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <i class="fa-solid fa-circle-check text-saffron text-lg shrink-0 mt-1"></i>
+                            <p class="text-earthLight leading-relaxed">
+                                <strong class="text-earth">Lifelong Learning Foundation:</strong> Build a strong, self-reliant foundation to continue learning Sanskrit independently or in advanced batches.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. COURSE HIGHLIGHTS & FUN ACTIVITIES -->
+    <section id="activities" class="py-14 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Joyful Immersion</span>
+            <h2 class="font-devanagari text-3xl sm:text-4xl font-bold text-earth mt-1">Course Highlights & Fun Activities</h2>
+            <p class="text-earthLight text-sm sm:text-base mt-2">
+                Click any activity below to explore how we make every session across all 10 days lively and memorable.
+            </p>
+        </div>
+
+        <!-- Interactive Activity Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8" id="activity-tabs">
+            <button onclick="selectActivity('all')" data-tab="all" class="activity-tab active px-4 py-2 rounded-full text-sm font-semibold bg-earth text-parchment shadow-sm transition-all">
+                All 5 Pillars
+            </button>
+            <button onclick="selectActivity('spoken')" data-tab="spoken" class="activity-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                संभाषणम् (Spoken)
+            </button>
+            <button onclick="selectActivity('story')" data-tab="story" class="activity-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                कथाकथनम् (Stories)
+            </button>
+            <button onclick="selectActivity('shloka')" data-tab="shloka" class="activity-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                श्लोकोच्चारणम् (Shlokas)
+            </button>
+            <button onclick="selectActivity('song')" data-tab="song" class="activity-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                संस्कृतगीतानि (Songs)
+            </button>
+            <button onclick="selectActivity('jokes')" data-tab="jokes" class="activity-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                संस्कृतविनोदाः (Jokes)
+            </button>
+        </div>
+
+        <!-- Activity Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="activity-grid">
+            <!-- 1. Spoken Practice -->
+            <div data-category="spoken" class="activity-card bg-white rounded-3xl p-6 gold-border-glow card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <span class="font-devanagari text-sm font-bold text-saffron bg-saffron/10 px-3 py-1 rounded-full">संभाषणम्</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-earth mb-2">Spoken Practice</h3>
+                    <p class="text-sm text-earthLight leading-relaxed">
+                        Everyday greetings, self-introduction, simple sentences, and real-life conversational dialogues practiced live in class.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-saffron/15 text-xs font-devanagari text-earth font-semibold">
+                    उदाहरणम्: "भवतः नाम किम्? मम नाम रोहितः।"
+                </div>
+            </div>
+
+            <!-- 2. Storytelling -->
+            <div data-category="story" class="activity-card bg-white rounded-3xl p-6 gold-border-glow card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <span class="font-devanagari text-sm font-bold text-saffron bg-saffron/10 px-3 py-1 rounded-full">कथाकथनम्</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-earth mb-2">Storytelling</h3>
+                    <p class="text-sm text-earthLight leading-relaxed">
+                        Short, engaging moral and Panchatantra stories narrated in simple Sanskrit to naturally boost listening comprehension and vocabulary.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-saffron/15 text-xs font-devanagari text-earth font-semibold">
+                    सरलकथाभिः भाषाबोधः सुलभः भवति।
+                </div>
+            </div>
+
+            <!-- 3. Shloka Recitations -->
+            <div data-category="shloka" class="activity-card bg-white rounded-3xl p-6 gold-border-glow card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-om"></i>
+                        </div>
+                        <span class="font-devanagari text-sm font-bold text-saffron bg-saffron/10 px-3 py-1 rounded-full">श्लोकोच्चारणम्</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-earth mb-2">Shloka Recitations</h3>
+                    <p class="text-sm text-earthLight leading-relaxed">
+                        Traditional Subhashitas and inspirational shlokas taught with accurate Sanskrit pronunciation (उच्चारणम्) and simple, practical meanings.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-saffron/15 text-xs font-devanagari text-earth font-semibold">
+                    स्पष्टोच्चारणसहितं सुभाषितपठनम्।
+                </div>
+            </div>
+
+            <!-- 4. Sanskrit Songs -->
+            <div data-category="song" class="activity-card bg-white rounded-3xl p-6 gold-border-glow card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-music"></i>
+                        </div>
+                        <span class="font-devanagari text-sm font-bold text-saffron bg-saffron/10 px-3 py-1 rounded-full">संस्कृतगीतानि</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-earth mb-2">Sanskrit Songs</h3>
+                    <p class="text-sm text-earthLight leading-relaxed">
+                        Melodious, rhythmic Sanskrit songs that help learners absorb sentence patterns and new words effortlessly while enjoying the rhythm.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-saffron/15 text-xs font-devanagari text-earth font-semibold">
+                    मधुरगीतैः आनन्दमयं शिक्षणम्।
+                </div>
+            </div>
+
+            <!-- 5. Sanskrit Jokes -->
+            <div data-category="jokes" class="activity-card bg-white rounded-3xl p-6 gold-border-glow card-hover flex flex-col justify-between sm:col-span-2 lg:col-span-2">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-face-laugh-beam"></i>
+                        </div>
+                        <span class="font-devanagari text-sm font-bold text-saffron bg-saffron/10 px-3 py-1 rounded-full">संस्कृतविनोदाः</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-earth mb-2">Sanskrit Jokes & Riddles</h3>
+                    <p class="text-sm text-earthLight leading-relaxed">
+                        Light-hearted Sanskrit jokes, clever wordplay, and traditional riddles (प्रहेलिकाः) that keep the classroom atmosphere warm, lively, and full of smiles.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-saffron/15 text-xs font-devanagari text-earth font-semibold">
+                    हास्यविनोदेन सह संस्कृतस्य अभ्यासः।
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. INCLUDED LEARNING RESOURCES & SUPPORT -->
+    <section id="resources" class="py-14 sm:py-20 bg-gradient-to-br from-forestGreen via-[#236B43] to-deepSky text-white px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-white/90 bg-white/15 px-3 py-1 rounded-full">Complete Learning Kit</span>
+                <h2 class="font-devanagari text-3xl sm:text-4xl font-bold text-white mt-2">Included Resources & Support</h2>
+                <p class="text-white/85 text-sm sm:text-base mt-2">
+                    Everything you need to revise comfortably and continue your Sanskrit journey long after the 10 days.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Resource 1 -->
+                <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-3xl p-6 hover:bg-white/20 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-white text-forestGreen flex items-center justify-center text-2xl mb-4 shadow-sm">
+                        <i class="fa-solid fa-circle-play"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">All 10 Session Recordings</h3>
+                    <p class="text-sm text-white/90 leading-relaxed">
+                        Missed a live class or want to revise pronunciation? Get access to recordings of all 10 sessions.
+                    </p>
+                </div>
+
+                <!-- Resource 2 -->
+                <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-3xl p-6 hover:bg-white/20 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-white text-deepSky flex items-center justify-center text-2xl mb-4 shadow-sm">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">PDFs, Notes & Worksheets</h3>
+                    <p class="text-sm text-white/90 leading-relaxed">
+                        Structured daily class notes, vocabulary PDFs, and interactive practice worksheets for daily reinforcement.
+                    </p>
+                </div>
+
+                <!-- Resource 3 -->
+                <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-3xl p-6 hover:bg-white/20 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-white text-forestGreen flex items-center justify-center text-2xl mb-4 shadow-sm">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Future Learning Roadmap</h3>
+                    <p class="text-sm text-white/90 leading-relaxed">
+                        Personal guidance and clear next-step suggestions on how to keep practicing Sanskrit in daily life.
+                    </p>
+                </div>
+
+                <!-- Resource 4 -->
+                <div class="bg-white/15 backdrop-blur-sm border border-white/25 rounded-3xl p-6 hover:bg-white/20 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-white text-deepSky flex items-center justify-center text-2xl mb-4 shadow-sm">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Book Recommendations</h3>
+                    <p class="text-sm text-white/90 leading-relaxed">
+                        Curated list of beginner-friendly Sanskrit storybooks and conversational guides recommended by Acharya ji.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. STUDENT REVIEWS / TESTIMONIALS SECTION -->
+    <section id="reviews" class="py-14 sm:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Learner Voices • अनुभवकथनम्</span>
+                <h2 class="font-devanagari text-3xl sm:text-4xl font-bold text-earth mt-1">What Our Students Say</h2>
+                <p class="text-earthLight text-sm sm:text-base mt-2 max-w-xl">
+                    Heartfelt feedback from parents, students, and working professionals who started speaking Sanskrit in just 10 days.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <!-- Overall Rating Summary Badge -->
+                <div class="bg-white rounded-2xl p-3.5 gold-border-glow flex items-center gap-3.5 shrink-0">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-earth">4.9<span class="text-sm text-earthLight">/5</span></div>
+                        <div class="text-goldAccent text-[11px]">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="h-8 w-px bg-saffron/25"></div>
+                    <div>
+                        <div class="text-xs sm:text-sm font-bold text-earth">1800+ Learners</div>
+                        <div class="text-[11px] text-earthLight">Verified Feedback</div>
+                    </div>
+                </div>
+
+                <!-- Student Feedback Submission Toggle -->
+                <button onclick="openReviewModal()" class="px-4 py-3.5 rounded-2xl bg-earth text-parchment text-xs sm:text-sm font-bold hover:bg-earthLight transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-pen-to-square text-goldAccent"></i>
+                    <span>Share Your Review</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Filter Pills for Reviews -->
+        <div class="flex flex-wrap gap-2 mb-8">
+            <button onclick="filterReviews('all')" data-rev="all" class="rev-filter-btn active px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-terracotta text-white transition-all">
+                All Reviews
+            </button>
+            <button onclick="filterReviews('professional')" data-rev="professional" class="rev-filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                Working Professionals
+            </button>
+            <button onclick="filterReviews('parent')" data-rev="parent" class="rev-filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                Parents & Families
+            </button>
+            <button onclick="filterReviews('student')" data-rev="student" class="rev-filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-earth border border-saffron/30 hover:bg-saffron/10 transition-all">
+                Students
+            </button>
+        </div>
+
+        <!-- Dynamic Reviews Grid (Rendered from Firestore + Defaults) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="reviews-container"></div>
+    </section>
+
+    <!-- 8. GOOGLE FORM REGISTRATION & SHARE SECTION -->
+    <section id="register" class="py-14 sm:py-20 bg-parchmentDark/80 border-t border-saffron/20 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Left Side: Official Google Form Integration Card -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 gold-border-glow space-y-6">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Centralized Registration</span>
+                            <h2 class="font-devanagari text-2xl sm:text-3xl font-bold text-earth mt-1">Register via Google Form</h2>
+                        </div>
+                        <span id="batch-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800 border border-green-200">
+                            <span class="w-2 h-2 rounded-full bg-green-600 animate-pulse"></span>
+                            Registrations Open
+                        </span>
+                    </div>
+
+                    <!-- Notice shown if Admin closes batch registrations -->
+                    <div id="registration-closed-notice" class="hidden p-5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-sm">
+                        <p class="font-bold flex items-center gap-2"><i class="fa-solid fa-lock"></i> Registrations for this batch are currently closed.</p>
+                        <p class="mt-1 text-xs">Please contact Achary Rohit Sharma or check back soon for the next batch dates.</p>
+                    </div>
+
+                    <!-- Active Google Form Registration Panel -->
+                    <div id="google-form-active-panel" class="space-y-5">
+                        <div class="p-4 rounded-2xl bg-gradient-to-r from-forestGreen/10 to-deepSky/10 border border-saffron/30 flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-deepSky">❄️ Winter Offer Fee</span>
+                                <div class="flex items-baseline gap-2 mt-0.5">
+                                    <span class="text-sm line-through text-earthLight">₹2500</span>
+                                    <span class="text-2xl font-extrabold text-forestGreen">₹1699</span>
+                                    <span class="text-xs text-earthLight">(10-Day Complete Course)</span>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/919805948884?text=%E0%A4%A8%E0%A4%AE%E0%A5%8B%20%E0%A4%A8%E0%A4%AE%E0%A4%83%20Achary%20Rohit%20Sharma%20ji!%20I%20need%20help%20with%20registration%20for%20the%2010-Day%20Sanskrit%20Course." target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Help: 9805948884</span>
+                            </a>
+                        </div>
+
+                        <p class="text-sm text-earthLight leading-relaxed">
+                            To keep all learner records organized in one place, registrations for the <strong>3rd – 12th December 2026</strong> (10-Day) batch are collected through our official <strong>Google Form</strong>.
+                        </p>
+
+                        <!-- Placeholder Alert when Owner hasn't pasted the Google Form URL yet -->
+                        <div id="gform-not-configured-box" class="p-4 rounded-2xl bg-parchment border border-saffron/40 text-xs sm:text-sm text-earth space-y-2">
+                            <div class="font-bold text-terracotta flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>Google Form Link Setup Pending</span>
+                            </div>
+                            <p class="text-earthLight">
+                                The official Google Form link will appear here once updated by <strong>Achary Rohit Sharma</strong> in the Admin Settings.
+                            </p>
+                            <button onclick="switchToAdminView()" class="inline-flex items-center gap-1.5 text-xs font-bold text-earth underline hover:text-terracotta">
+                                <i class="fa-solid fa-gear"></i>
+                                <span>Owner? Click here to paste Google Form Link</span>
+                            </button>
+                        </div>
+
+                        <!-- Primary Google Form Action Buttons (Shown when link is configured) -->
+                        <div id="gform-actions-box" class="hidden space-y-4">
+                            <div class="p-4 rounded-2xl bg-parchment/80 border border-saffron/30 flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="text-[11px] uppercase tracking-wider font-bold text-earthLight">Official Google Form Link</div>
+                                    <div id="gform-display-url" class="text-xs sm:text-sm font-mono text-earth truncate mt-0.5"></div>
+                                </div>
+                                <button onclick="copyGoogleFormLink()" class="shrink-0 px-3.5 py-2 rounded-xl bg-white border border-saffron/40 text-earth hover:bg-saffron/10 text-xs font-bold flex items-center gap-1.5 transition-colors">
+                                    <i class="fa-regular fa-copy text-terracotta"></i>
+                                    <span>Copy Link</span>
+                                </button>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <a id="primary-gform-link" href="#" target="_blank" rel="noopener noreferrer" class="py-4 px-5 rounded-2xl bg-gradient-to-r from-earth to-terracotta text-parchment font-bold text-sm shadow-lg hover:opacity-95 transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-google text-goldAccent text-base"></i>
+                                    <span>Open Google Form</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                </a>
+
+                                <button id="toggle-embed-btn" onclick="toggleEmbeddedGoogleForm()" class="py-4 px-5 rounded-2xl bg-parchmentDark hover:bg-saffron/20 border border-saffron/40 text-earth font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-window-maximize text-terracotta"></i>
+                                    <span id="toggle-embed-label">Fill Form Right Here</span>
+                                </button>
+                            </div>
+
+                            <!-- Optional Direct Batch WhatsApp Group Button (if set by Admin) -->
+                            <div id="public-wa-group-wrapper" class="hidden pt-1">
+                                <a id="public-wa-group-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-base"></i>
+                                    <span>After Filling Form: Join Learners' WhatsApp Group</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Embedded Google Form Container -->
+                        <div id="embedded-gform-container" class="hidden pt-2 space-y-2">
+                            <div class="flex items-center justify-between text-xs text-earthLight px-1">
+                                <span><i class="fa-solid fa-shield-halved text-green-700 mr-1"></i> Official Google Form Embed</span>
+                                <a id="embed-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="text-terracotta font-semibold hover:underline">
+                                    Not loading? Open in new tab →
+                                </a>
+                            </div>
+                            <div class="w-full rounded-2xl overflow-hidden border border-saffron/30 bg-parchment/40">
+                                <iframe id="gform-iframe" src="" class="w-full h-[640px] border-0" loading="lazy" title="मम भाषा संस्कृतम् Registration Google Form">Loading Google Form...</iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Share With Students & Friends Box -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-gradient-to-br from-forestGreen via-[#256D4B] to-deepSky text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-terracotta/40">
+                        <div class="w-12 h-12 rounded-2xl bg-white/20 text-white flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-share-from-square"></i>
+                        </div>
+                        <h3 class="font-devanagari text-2xl font-bold text-white">Share With Students & Family</h3>
+                        <p class="text-sm text-white/90 mt-2 leading-relaxed">
+                            Help spread the beauty of Sanskrit! Copy the ready-to-share WhatsApp invitation (automatically includes your Google Form link) or copy the direct link.
+                        </p>
+
+                        <!-- Preview of Shareable Invite -->
+                        <div class="mt-4 p-3.5 rounded-2xl bg-black/20 border border-white/20 text-xs text-white/95 space-y-1 font-sans">
+                            <p class="font-bold text-white">🙏 मम भाषा संस्कृतम् — किञ्चित् संस्कृतम् अपि</p>
+                            <p>10-Day Live Sanskrit Course by Achary Rohit Sharma</p>
+                            <p>📅 3rd – 12th Dec 2026 | ⏰ 7:00 – 8:00 PM IST</p>
+                            <p>❄️ Winter Offer: ₹1699 (MRP ₹2500) | 📱 WhatsApp: 9805948884</p>
+                        </div>
+
+                        <div class="mt-5 space-y-3">
+                            <button onclick="copyInviteMessage()" class="w-full py-3.5 px-4 rounded-xl bg-white text-forestGreen font-bold text-sm hover:bg-parchmentDark transition-all flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-saffron text-lg"></i>
+                                <span>Copy Complete WhatsApp Invite</span>
+                            </button>
+
+                            <a href="https://wa.me/919805948884?text=%E0%A4%A8%E0%A4%AE%E0%A5%8B%20%E0%A4%A8%E0%A4%AE%E0%A4%83%20Achary%20Rohit%20Sharma%20ji!%20I%20have%20a%20query%20about%20the%2010-Day%20Sanskrit%20Course." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Chat on WhatsApp: 9805948884</span>
+                            </a>
+
+                            <button onclick="copyPageLink()" class="w-full py-3 px-4 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-semibold text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-link"></i>
+                                <span>Copy Website Link</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick FAQ / Reassurance -->
+                    <div class="bg-white rounded-3xl p-6 gold-border-glow space-y-3">
+                        <h4 class="font-bold text-earth flex items-center gap-2">
+                            <i class="fa-solid fa-circle-question text-terracotta"></i>
+                            <span>Quick Notes for Learners</span>
+                        </h4>
+                        <ul class="text-xs sm:text-sm text-earthLight space-y-2">
+                            <li class="flex items-start gap-2">
+                                <span class="text-terracotta font-bold">•</span>
+                                <span>Medium of instruction is simple Hindi & English so everyone feels comfortable from Day 1.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-terracotta font-bold">•</span>
+                                <span>All session recordings, PDFs, and worksheets are shared in the private learner group.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-gradient-to-b from-[#173A2B] to-[#0E2A38] text-white pt-12 pb-8 px-4 sm:px-6 border-t-4 border-terracotta">
+        <div class="max-w-6xl mx-auto text-center space-y-6">
+            <div>
+                <div class="inline-flex items-center justify-center rounded-full bg-white shadow-xl border-2 border-terracotta/60 mb-3 p-1 overflow-hidden">
+                    <img src="https://i.ibb.co/YBkLydyr/logo.jpg" alt="Kinchit Samskritam Api Logo" onerror="this.onerror=null; this.src='https://placehold.co/200x200/FFFFFF/2E7D32?text=KSA';" class="w-20 h-20 object-contain rounded-full">
+                </div>
+
+                <h2 class="font-devanagari text-2xl sm:text-3xl font-bold text-white">मम भाषा संस्कृतम्</h2>
+                <p class="font-devanagari text-sm text-terracotta font-semibold mt-1">
+                    किञ्चित् संस्कृतम् अपि &nbsp;|&nbsp; Achary Rohit Sharma
+                </p>
+                <div class="mt-3">
+                    <a href="https://wa.me/919805948884" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-600/20 border border-green-400/40 text-green-300 hover:bg-green-600/30 text-xs sm:text-sm font-bold transition-all">
+                        <i class="fa-brands fa-whatsapp text-green-400 text-base"></i>
+                        <span>WhatsApp Contact: +91 9805948884</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Closing Census 2027 Slogan -->
+            <div class="max-w-3xl mx-auto p-4 sm:p-5 rounded-2xl bg-white/10 border border-terracotta/40">
+                <p class="text-sm sm:text-base md:text-lg font-bold text-white">
+                    “Contribute to the Growth of Indian Culture — Declare ‘Sanskrit’ as Your Mother Tongue in Census 2027!”
+                </p>
+            </div>
+
+            <div class="pt-4 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between text-xs text-white/75 gap-3">
+                <p>© 2026 <span class="font-devanagari">किञ्चित् संस्कृतम् अपि</span>. All Rights Reserved.</p>
+                <p class="font-devanagari">जयतु संस्कृतम् • जयतु भारतम्</p>
+            </div>
+        </div>
+    </footer>
+    </div> <!-- END OF PUBLIC VIEW -->
+
+
+    <!-- =====================================================================
+         VIEW 2: DEDICATED PRIVATE ADMIN DATABASE PAGE (#admin)
+         ===================================================================== -->
+    <div id="admin-view" class="hidden min-h-screen bg-[#F5EFE6]">
+        
+        <!-- Admin Top Bar -->
+        <header class="sticky top-0 z-40 bg-earth text-parchment border-b border-goldAccent/30 shadow-md">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-goldAccent/20 border border-goldAccent/40 text-goldAccent flex items-center justify-center font-bold text-lg">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-bold text-base sm:text-lg text-white">Admin Database Portal</span>
+                            <span class="text-[10px] uppercase tracking-widest bg-terracotta text-white px-2 py-0.5 rounded font-bold">Owner Only</span>
+                        </div>
+                        <p class="font-devanagari text-xs text-parchment/70">किञ्चित् संस्कृतम् अपि • मम भाषा संस्कृतम्</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2.5">
+                    <button onclick="switchToPublicView()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-parchment text-xs sm:text-sm font-semibold transition-all flex items-center gap-1.5">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <span>Public Website</span>
+                    </button>
+                    <button id="admin-logout-btn" onclick="adminSignOut()" class="hidden px-3.5 py-2 rounded-xl bg-terracotta hover:opacity-90 text-white text-xs sm:text-sm font-semibold transition-all flex items-center gap-1.5">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        <span>Sign Out</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- ADMIN GATE 1: LOGIN SCREEN (Shown when not signed in with Google/Email) -->
+        <div id="admin-login-screen" class="max-w-md mx-auto px-4 py-16 sm:py-24">
+            <div class="bg-white rounded-3xl p-7 sm:p-9 gold-border-glow text-center space-y-6">
+                <div class="w-16 h-16 rounded-2xl bg-earth text-goldAccent flex items-center justify-center text-3xl mx-auto shadow-md">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Restricted Area</span>
+                    <h2 class="font-devanagari text-2xl sm:text-3xl font-bold text-earth mt-1">Owner Database Login</h2>
+                    <p class="text-sm text-earthLight mt-2">
+                        Only <strong>Achary Rohit Sharma</strong> (authorized owner) can access student registrations, phone numbers, and course controls.
+                    </p>
+                </div>
+
+                <!-- Primary Google Sign-In Button -->
+                <button onclick="signInWithGoogleOwner()" class="w-full py-3.5 px-4 rounded-2xl bg-earth hover:bg-earthLight text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-google text-goldAccent text-lg"></i>
+                    <span>Sign in with Owner Google Account</span>
+                </button>
+
+                <div class="relative flex py-1 items-center">
+                    <div class="flex-grow border-t border-saffron/25"></div>
+                    <span class="flex-shrink mx-3 text-xs text-earthLight uppercase">Or Owner Email</span>
+                    <div class="flex-grow border-t border-saffron/25"></div>
+                </div>
+
+                <!-- Email / Password Owner Login Form -->
+                <form onsubmit="signInWithEmailOwner(event)" class="space-y-3 text-left">
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">Owner Email</label>
+                        <input type="email" id="admin-email-input" required placeholder="owner@kinchitsamskritam.org" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/70 border border-saffron/30 text-sm text-earth focus:outline-none focus:border-terracotta">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">Password</label>
+                        <input type="password" id="admin-pass-input" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/70 border border-saffron/30 text-sm text-earth focus:outline-none focus:border-terracotta">
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-saffron/20 hover:bg-saffron/30 text-earth font-bold text-sm border border-saffron/40 transition-all">
+                        Login with Email & Password
+                    </button>
+                </form>
+
+                <p class="text-[11px] text-earthLight leading-relaxed">
+                    <i class="fa-solid fa-lock text-terracotta mr-1"></i>
+                    First-time setup: The very first owner account to sign in claims permanent Admin ownership in the database.
+                </p>
+            </div>
+        </div>
+
+        <!-- ADMIN GATE 2: UNAUTHORIZED / ACCESS DENIED SCREEN -->
+        <div id="admin-denied-screen" class="hidden max-w-lg mx-auto px-4 py-16 sm:py-24">
+            <div class="bg-white rounded-3xl p-8 border-2 border-red-200 shadow-xl text-center space-y-5">
+                <div class="w-16 h-16 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-3xl mx-auto">
+                    <i class="fa-solid fa-ban"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold text-red-700">Access Denied / Unauthorized</h2>
+                    <p class="text-sm text-earthLight mt-2">
+                        This database is strictly locked to the course owner (<strong>Achary Rohit Sharma</strong>). Your account does not have administrator privileges.
+                    </p>
+                    <div class="mt-3 p-3 rounded-xl bg-parchment text-xs text-earth font-mono break-all" id="denied-user-info"></div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                    <button onclick="adminSignOut()" class="px-5 py-2.5 rounded-xl bg-red-600 text-white text-sm font-bold hover:bg-red-700 transition-all">
+                        Sign Out & Switch Account
+                    </button>
+                    <button onclick="switchToPublicView()" class="px-5 py-2.5 rounded-xl bg-earth text-white text-sm font-bold hover:opacity-90 transition-all">
+                        Return to Public Page
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADMIN GATE 3: AUTHORIZED OWNER DASHBOARD -->
+        <div id="admin-dashboard-content" class="hidden max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+            
+            <!-- TOP PRIORITY CARD: GOOGLE FORM & CENTRALIZED RESPONSES CONTROL -->
+            <div class="bg-white rounded-3xl p-6 sm:p-7 gold-border-glow border-l-4 border-l-terracotta">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-saffron/20">
+                    <div class="flex items-start sm:items-center gap-3.5">
+                        <div class="w-12 h-12 rounded-2xl bg-terracotta/10 text-terracotta flex items-center justify-center text-2xl shrink-0">
+                            <i class="fa-brands fa-google"></i>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h2 class="text-lg sm:text-xl font-bold text-earth">Google Form & Batch Settings</h2>
+                                <span id="admin-gform-status-pill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">Not Linked Yet</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-earthLight mt-0.5">
+                                Connect your Google Form so all student registrations go directly into one centralized Google Sheet.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Launch Buttons for Owner -->
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <a id="admin-open-gform-btn" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-4 py-2.5 rounded-xl bg-parchmentDark hover:bg-saffron/20 text-earth text-xs sm:text-sm font-bold border border-saffron/40 items-center gap-1.5 transition-all">
+                            <i class="fa-solid fa-up-right-from-square text-terracotta"></i>
+                            <span>View Live Form</span>
+                        </a>
+                        <a id="admin-open-gsheet-btn" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-4 py-2.5 rounded-xl bg-green-700 hover:bg-green-800 text-white text-xs sm:text-sm font-bold shadow-sm items-center gap-1.5 transition-all">
+                            <i class="fa-solid fa-table"></i>
+                            <span>Open Google Sheet Responses</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form onsubmit="saveCourseSettings(event)" class="mt-5 grid grid-cols-1 lg:grid-cols-12 gap-4 items-end">
+                    <div class="lg:col-span-5">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-earth mb-1.5">
+                            Google Form Registration URL *
+                        </label>
+                        <input type="url" id="setting-gform-link" placeholder="https://forms.gle/... or https://docs.google.com/forms/d/e/.../viewform" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/70 border border-saffron/35 text-sm text-earth focus:outline-none focus:border-terracotta">
+                    </div>
+
+                    <div class="lg:col-span-4">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-earth mb-1.5">
+                            Linked Google Sheet Responses URL (Optional)
+                        </label>
+                        <input type="url" id="setting-gsheet-link" placeholder="https://docs.google.com/spreadsheets/d/..." class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/70 border border-saffron/35 text-sm text-earth focus:outline-none focus:border-terracotta">
+                    </div>
+
+                    <div class="lg:col-span-3 flex items-center gap-2.5">
+                        <label class="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-parchment border border-saffron/30 cursor-pointer select-none">
+                            <input type="checkbox" id="setting-reg-open" checked class="w-4 h-4 accent-terracotta">
+                            <span class="text-xs font-bold text-earth">Batch Open</span>
+                        </label>
+                        <button type="submit" class="flex-grow py-2.5 px-4 rounded-xl bg-gradient-to-r from-earth to-terracotta text-white font-bold text-sm shadow-md hover:opacity-95 transition-all">
+                            Save Links
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Owner Welcome & Stats Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-2xl p-5 gold-border-glow flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-earthLight">Total Registrations</span>
+                        <div class="text-3xl font-bold text-earth mt-1" id="stat-total-regs">0</div>
+                        <span class="text-xs text-green-700 font-medium">Live Database Sync</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 gold-border-glow flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-earthLight">Confirmed Seats</span>
+                        <div class="text-3xl font-bold text-green-700 mt-1" id="stat-confirmed-regs">0</div>
+                        <span class="text-xs text-earthLight">Verified Students</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-green-100 text-green-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 gold-border-glow flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-earthLight">Pending Follow-Up</span>
+                        <div class="text-3xl font-bold text-amber-600 mt-1" id="stat-pending-regs">0</div>
+                        <span class="text-xs text-earthLight">Awaiting Contact</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 gold-border-glow flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-earthLight">Public Reviews</span>
+                        <div class="text-3xl font-bold text-earth mt-1" id="stat-total-reviews">0</div>
+                        <span class="text-xs text-earthLight">Live Testimonials</span>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-earth/10 text-earth flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-star text-goldAccent"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Workspace Navigation Tabs -->
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-saffron/25 pb-4">
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="switchAdminTab('registrations')" data-admintab="registrations" class="admin-nav-tab active px-5 py-2.5 rounded-xl bg-earth text-parchment font-bold text-sm shadow-sm flex items-center gap-2 transition-all">
+                        <i class="fa-solid fa-table-list text-goldAccent"></i>
+                        <span>Student Registrations</span>
+                    </button>
+                    <button onclick="switchAdminTab('reviews')" data-admintab="reviews" class="admin-nav-tab px-5 py-2.5 rounded-xl bg-white text-earth border border-saffron/30 font-bold text-sm flex items-center gap-2 hover:bg-saffron/10 transition-all">
+                        <i class="fa-solid fa-comments text-terracotta"></i>
+                        <span>Manage Reviews</span>
+                    </button>
+                    <button onclick="switchAdminTab('settings')" data-admintab="settings" class="admin-nav-tab px-5 py-2.5 rounded-xl bg-white text-earth border border-saffron/30 font-bold text-sm flex items-center gap-2 hover:bg-saffron/10 transition-all">
+                        <i class="fa-solid fa-sliders text-terracotta"></i>
+                        <span>Course & Owner Settings</span>
+                    </button>
+                </div>
+
+                <div class="text-xs text-earthLight bg-white px-3.5 py-2 rounded-xl border border-saffron/25">
+                    Logged in as: <strong class="text-earth" id="owner-badge-email">Owner</strong>
+                </div>
+            </div>
+
+            <!-- TAB 1: STUDENT REGISTRATIONS DATABASE -->
+            <div id="admin-tab-registrations" class="space-y-4">
+                <!-- Search, Filter & Action Toolbar -->
+                <div class="bg-white rounded-2xl p-4 gold-border-glow flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
+                    <div class="flex flex-col sm:flex-row gap-3 flex-grow">
+                        <div class="relative flex-grow max-w-md">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-earthLight text-sm"></i>
+                            <input type="text" id="admin-search-input" oninput="renderAdminTable()" placeholder="Search by name, phone, or city..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth focus:outline-none focus:border-terracotta">
+                        </div>
+                        <select id="admin-status-filter" onchange="renderAdminTable()" class="px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth focus:outline-none">
+                            <option value="all">All Statuses</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Contacted">Contacted</option>
+                            <option value="Confirmed">Confirmed</option>
+                        </select>
+                        <select id="admin-level-filter" onchange="renderAdminTable()" class="px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth focus:outline-none">
+                            <option value="all">All Levels</option>
+                            <option value="Complete Beginner">Complete Beginner</option>
+                            <option value="Studied in School">Studied in School</option>
+                            <option value="Can Read Devanagari">Can Read Devanagari</option>
+                            <option value="Basic Understanding">Basic Understanding</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="openManualStudentModal()" class="px-4 py-2.5 rounded-xl bg-earth text-parchment text-xs sm:text-sm font-bold hover:opacity-90 transition-all flex items-center gap-1.5">
+                            <i class="fa-solid fa-user-plus text-goldAccent"></i>
+                            <span>Add Student</span>
+                        </button>
+                        <button onclick="exportRegistrationsCSV()" class="px-4 py-2.5 rounded-xl bg-green-700 hover:bg-green-800 text-white text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 shadow-sm">
+                            <i class="fa-solid fa-file-excel"></i>
+                            <span>Export CSV / Excel</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Responsive Data Table -->
+                <div class="bg-white rounded-3xl gold-border-glow overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-parchmentDark text-earth text-xs uppercase tracking-wider border-b border-saffron/25">
+                                    <th class="py-3.5 px-4 font-bold">Student Details</th>
+                                    <th class="py-3.5 px-4 font-bold">WhatsApp & Email</th>
+                                    <th class="py-3.5 px-4 font-bold">City & Level</th>
+                                    <th class="py-3.5 px-4 font-bold">Status</th>
+                                    <th class="py-3.5 px-4 font-bold text-right">Quick Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-registrations-tbody" class="divide-y divide-saffron/15 text-sm">
+                                <tr>
+                                    <td colspan="5" class="py-10 text-center text-earthLight">Loading student records...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: MANAGE REVIEWS -->
+            <div id="admin-tab-reviews" class="hidden space-y-4">
+                <div class="bg-white rounded-2xl p-4 gold-border-glow flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <h3 class="font-bold text-earth">Student Testimonials Database</h3>
+                        <p class="text-xs text-earthLight">Approve, hide, or delete reviews displayed on the public landing page.</p>
+                    </div>
+                    <button onclick="openReviewModal(true)" class="px-4 py-2.5 rounded-xl bg-earth text-parchment text-xs sm:text-sm font-bold hover:opacity-90 flex items-center gap-1.5">
+                        <i class="fa-solid fa-plus text-goldAccent"></i>
+                        <span>Add Official Review</span>
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="admin-reviews-list"></div>
+            </div>
+
+            <!-- TAB 3: COURSE & OWNER SETTINGS -->
+            <div id="admin-tab-settings" class="hidden max-w-2xl">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 gold-border-glow space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-earth">WhatsApp Group & Owner Lock Details</h3>
+                        <p class="text-xs text-earthLight mt-1">Configure the learner WhatsApp group invite and inspect your owner lock credentials.</p>
+                    </div>
+
+                    <form onsubmit="saveCourseSettings(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-earth mb-1.5">Batch WhatsApp Group Invite Link</label>
+                            <input type="url" id="setting-wa-link" placeholder="https://chat.whatsapp.com/..." class="w-full px-4 py-3 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth focus:outline-none focus:border-terracotta">
+                            <p class="text-[11px] text-earthLight mt-1">Displayed on the registration card so students can join your WhatsApp group right after submitting the Google Form.</p>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-earth mb-1.5">Authorized Owner Lock Info</label>
+                            <div class="p-3.5 rounded-xl bg-parchmentDark/60 border border-saffron/25 text-xs text-earth space-y-1">
+                                <p><strong>Locked Owner UID:</strong> <span id="settings-owner-uid" class="font-mono"></span></p>
+                                <p><strong>Locked Owner Email:</strong> <span id="settings-owner-email" class="font-mono"></span></p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-gradient-to-r from-earth to-terracotta text-white font-bold text-sm shadow-md hover:opacity-95 transition-all">
+                            Save Settings
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div> <!-- END OF ADMIN VIEW -->
+
+
+    <!-- =====================================================================
+         MODALS: SHARE, SUBMIT REVIEW, & MANUAL STUDENT ENTRY
+         ===================================================================== -->
+    <!-- Share Modal -->
+    <div id="share-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-saffron/30 relative">
+            <button onclick="closeShareModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-parchment text-earth hover:bg-saffron/20 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center space-y-2 mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-saffron/15 text-terracotta flex items-center justify-center text-xl mx-auto">
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+                <h3 class="font-devanagari text-2xl font-bold text-earth">Share With Students & Family</h3>
+                <p class="text-xs sm:text-sm text-earthLight">Invite your students, friends, and family to learn Sanskrit.</p>
+            </div>
+
+            <div class="space-y-3">
+                <button onclick="copyInviteMessage(); closeShareModal();" class="w-full py-3.5 px-4 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Copy WhatsApp Invite Message</span>
+                </button>
+                <button onclick="copyPageLink(); closeShareModal();" class="w-full py-3.5 px-4 rounded-xl bg-earth hover:bg-earthLight text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-link"></i>
+                    <span>Copy Page URL</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Review Submission Modal -->
+    <div id="review-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-saffron/30 relative">
+            <button onclick="closeReviewModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-parchment text-earth hover:bg-saffron/20 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="mb-5">
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Learner Experience</span>
+                <h3 class="font-devanagari text-2xl font-bold text-earth">Share Your Feedback</h3>
+            </div>
+
+            <form onsubmit="submitNewReview(event)" class="space-y-3.5">
+                <input type="hidden" id="rev-is-admin" value="false">
+                <div>
+                    <label class="block text-xs font-bold text-earth mb-1">Your Name *</label>
+                    <input type="text" id="rev-name" required placeholder="e.g. Priya Nair" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">City *</label>
+                        <input type="text" id="rev-city" required placeholder="e.g. Mumbai" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">Category *</label>
+                        <select id="rev-role" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                            <option value="professional">Working Professional</option>
+                            <option value="parent">Parent / Family</option>
+                            <option value="student">Student</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-earth mb-1">Role Label (Shown on card) *</label>
+                    <input type="text" id="rev-badge" required placeholder="e.g. Software Engineer / Parent" class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-earth mb-1">Your Experience with Achary Rohit Sharma *</label>
+                    <textarea id="rev-text" rows="3" required placeholder="Share how the 10-day Sanskrit course helped you..." class="w-full px-3.5 py-2.5 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-earth to-terracotta text-white font-bold text-sm shadow-md">
+                    Submit Review
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Manual Student Entry / Edit Modal (Admin Only) -->
+    <div id="manual-student-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-saffron/30 relative">
+            <button onclick="closeManualStudentModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-parchment text-earth hover:bg-saffron/20 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h3 id="manual-modal-title" class="text-xl font-bold text-earth mb-4">Add Student Record</h3>
+
+            <form onsubmit="saveManualStudent(event)" class="space-y-3">
+                <input type="hidden" id="edit-student-id" value="">
+                <div>
+                    <label class="block text-xs font-bold text-earth mb-1">Full Name *</label>
+                    <input type="text" id="m-name" required class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">Age *</label>
+                        <input type="number" id="m-age" min="12" max="100" required class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">WhatsApp *</label>
+                        <input type="tel" id="m-phone" required class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">City / State *</label>
+                        <input type="text" id="m-city" required class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-earth mb-1">Status</label>
+                        <select id="m-status" class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                            <option value="Confirmed">Confirmed</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Contacted">Contacted</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-earth mb-1">Sanskrit Level</label>
+                    <select id="m-level" class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                        <option value="Complete Beginner">Complete Beginner</option>
+                        <option value="Studied in School">Studied in School</option>
+                        <option value="Can Read Devanagari">Can Read Devanagari</option>
+                        <option value="Basic Understanding">Basic Understanding</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-earth mb-1">Notes / Purpose</label>
+                    <input type="text" id="m-goal" class="w-full px-3.5 py-2 rounded-xl bg-parchment/60 border border-saffron/30 text-sm text-earth">
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-earth text-white font-bold text-sm mt-2">
+                    Save Record
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         FIREBASE REALTIME DATABASE & AUTHENTICATION MODULE + UI LOGIC
+         ===================================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { 
+            getAuth, 
+            signInAnonymously, 
+            signInWithCustomToken, 
+            signInWithPopup, 
+            GoogleAuthProvider, 
+            signInWithEmailAndPassword,
+            createUserWithEmailAndPassword,
+            signOut, 
+            onAuthStateChanged 
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { 
+            getFirestore, 
+            doc, 
+            getDoc, 
+            setDoc, 
+            addDoc, 
+            updateDoc, 
+            deleteDoc, 
+            onSnapshot, 
+            collection 
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Initialize Firebase with environment config
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'kinchit-samskritam-api';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        
+        let app = null;
+        let auth = null;
+        let db = null;
+        if (firebaseConfig && firebaseConfig.apiKey) {
+            app = initializeApp(firebaseConfig);
+            auth = getAuth(app);
+            db = getFirestore(app);
+        }
+
+        // Global App State
+        let currentUser = null;
+        let isVerifiedOwner = false;
+        let ownerLockData = null;
+        let allRegistrations = [];
+        let dbReviews = [];
+        let currentReviewFilter = 'all';
+        let isEmbedOpen = false;
+        const DEFAULT_GOOGLE_FORM_URL = 'https://forms.gle/Bo3iN5UqVST1FfC4A';
+        let courseSettings = {
+            regOpen: true,
+            waGroupLink: '',
+            googleFormLink: DEFAULT_GOOGLE_FORM_URL,
+            googleSheetLink: ''
+        };
+        window.activeGoogleFormUrl = DEFAULT_GOOGLE_FORM_URL;
+
+        // Default Curated Reviews (Always shown alongside owner-approved database reviews)
+        const DEFAULT_REVIEWS = [
+            {
+                id: 'default-1',
+                name: 'Ananya Deshmukh',
+                city: 'Pune',
+                role: 'professional',
+                badge: 'IT Professional',
+                text: 'I was always hesitant to speak Sanskrit despite knowing basic shlokas. Achary Rohit Sharma’s storytelling and daily conversational exercises made me speak full sentences by Day 5!'
+            },
+            {
+                id: 'default-2',
+                name: 'Rajeshwari & Aarav Kulkarni',
+                city: 'Bengaluru',
+                role: 'parent',
+                badge: 'Parent & 14-Yr Student',
+                text: 'My 14-year-old son and I attended together every evening from 7 to 8 PM. The Sanskrit songs, jokes, and worksheets kept him excited every single day.'
+            },
+            {
+                id: 'default-3',
+                name: 'Siddharth Joshi',
+                city: 'Delhi',
+                role: 'student',
+                badge: 'College Student',
+                text: 'The 55-minute format is super crisp and zero-boring! Getting session recordings and beginner book recommendations helped me continue reading Sanskrit stories on my own.'
+            },
+            {
+                id: 'default-4',
+                name: 'Dr. Meenakshi Iyer',
+                city: 'Chennai',
+                role: 'professional',
+                badge: 'Educator',
+                text: 'A wonderful initiative by Kinchit Samskritam Api. Achary ji explains pronunciation and daily usage so naturally that anyone above 12 can follow effortlessly.'
+            },
+            {
+                id: 'default-5',
+                name: 'Vikramaditya Sharma',
+                city: 'Jaipur',
+                role: 'parent',
+                badge: 'Parent',
+                text: 'Inspired by this workshop, our entire family is proud to declare Sanskrit as our mother tongue in Census 2027. Truly transformative 15 days!'
+            },
+            {
+                id: 'default-6',
+                name: 'Kavya Nair',
+                city: 'Mumbai',
+                role: 'student',
+                badge: 'High Schooler',
+                text: 'The Sanskrit riddles (प्रहेलिकाः) and short Panchatantra stories were my favorite part. I no longer fear Sanskrit grammar!'
+            }
+        ];
+
+        // Google Form URL Helper & Public UI Sync
+        function formatGoogleFormEmbedUrl(rawUrl) {
+            if (!rawUrl) return '';
+            try {
+                const urlObj = new URL(rawUrl);
+                if (urlObj.hostname.includes('docs.google.com') && urlObj.pathname.includes('/forms/')) {
+                    urlObj.searchParams.set('embedded', 'true');
+                    return urlObj.toString();
+                }
+                return rawUrl;
+            } catch (e) {
+                return rawUrl;
+            }
+        }
+
+        function applyCourseSettingsToPublicUI() {
+            const statusBadge = document.getElementById('batch-status-badge');
+            const closedNotice = document.getElementById('registration-closed-notice');
+            const activePanel = document.getElementById('google-form-active-panel');
+            const notConfiguredBox = document.getElementById('gform-not-configured-box');
+            const actionsBox = document.getElementById('gform-actions-box');
+            const displayUrl = document.getElementById('gform-display-url');
+            const primaryLink = document.getElementById('primary-gform-link');
+            const fallbackLink = document.getElementById('embed-fallback-link');
+            const iframe = document.getElementById('gform-iframe');
+            const waWrapper = document.getElementById('public-wa-group-wrapper');
+            const waLinkEl = document.getElementById('public-wa-group-link');
+
+            const gformUrl = (courseSettings.googleFormLink || '').trim();
+            window.activeGoogleFormUrl = gformUrl;
+
+            // Sync Admin inputs & buttons if present
+            const settingGformInput = document.getElementById('setting-gform-link');
+            const settingGsheetInput = document.getElementById('setting-gsheet-link');
+            const settingWaInput = document.getElementById('setting-wa-link');
+            const settingOpenCheckbox = document.getElementById('setting-reg-open');
+            const adminStatusPill = document.getElementById('admin-gform-status-pill');
+            const adminOpenGformBtn = document.getElementById('admin-open-gform-btn');
+            const adminOpenGsheetBtn = document.getElementById('admin-open-gsheet-btn');
+
+            if (settingGformInput && document.activeElement !== settingGformInput) settingGformInput.value = gformUrl;
+            if (settingGsheetInput && document.activeElement !== settingGsheetInput) settingGsheetInput.value = courseSettings.googleSheetLink || '';
+            if (settingWaInput && document.activeElement !== settingWaInput) settingWaInput.value = courseSettings.waGroupLink || '';
+            if (settingOpenCheckbox) settingOpenCheckbox.checked = courseSettings.regOpen !== false;
+
+            if (adminStatusPill) {
+                if (gformUrl) {
+                    adminStatusPill.textContent = 'Google Form Linked';
+                    adminStatusPill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-green-100 text-green-800';
+                } else {
+                    adminStatusPill.textContent = 'Not Linked Yet';
+                    adminStatusPill.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800';
+                }
+            }
+
+            if (adminOpenGformBtn) {
+                if (gformUrl) {
+                    adminOpenGformBtn.href = gformUrl;
+                    adminOpenGformBtn.classList.remove('hidden');
+                    adminOpenGformBtn.classList.add('inline-flex');
+                } else {
+                    adminOpenGformBtn.classList.add('hidden');
+                    adminOpenGformBtn.classList.remove('inline-flex');
+                }
+            }
+
+            if (adminOpenGsheetBtn) {
+                const gsheetUrl = (courseSettings.googleSheetLink || '').trim();
+                if (gsheetUrl) {
+                    adminOpenGsheetBtn.href = gsheetUrl;
+                    adminOpenGsheetBtn.classList.remove('hidden');
+                    adminOpenGsheetBtn.classList.add('inline-flex');
+                } else {
+                    adminOpenGsheetBtn.classList.add('hidden');
+                    adminOpenGsheetBtn.classList.remove('inline-flex');
+                }
+            }
+
+            // Batch Open vs Closed State
+            if (courseSettings.regOpen === false) {
+                statusBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-red-600"></span> Registrations Closed';
+                statusBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-red-100 text-red-800 border border-red-200';
+                closedNotice.classList.remove('hidden');
+                activePanel.classList.add('hidden');
+                return;
+            } else {
+                statusBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-green-600 animate-pulse"></span> Registrations Open';
+                statusBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800 border border-green-200';
+                closedNotice.classList.add('hidden');
+                activePanel.classList.remove('hidden');
+            }
+
+            // Configure Public Google Form Panel
+            if (gformUrl) {
+                notConfiguredBox.classList.add('hidden');
+                actionsBox.classList.remove('hidden');
+                displayUrl.textContent = gformUrl;
+                primaryLink.href = gformUrl;
+                fallbackLink.href = gformUrl;
+                if (isEmbedOpen && iframe.src !== formatGoogleFormEmbedUrl(gformUrl)) {
+                    iframe.src = formatGoogleFormEmbedUrl(gformUrl);
+                }
+            } else {
+                notConfiguredBox.classList.remove('hidden');
+                actionsBox.classList.add('hidden');
+                document.getElementById('embedded-gform-container').classList.add('hidden');
+                isEmbedOpen = false;
+            }
+
+            // Optional Batch WhatsApp Group Link
+            if (courseSettings.waGroupLink) {
+                waLinkEl.href = courseSettings.waGroupLink;
+                waWrapper.classList.remove('hidden');
+            } else {
+                waWrapper.classList.add('hidden');
+            }
+        }
+
+        window.handleHeroRegisterClick = function(e) {
+            if (window.activeGoogleFormUrl && courseSettings.regOpen !== false) {
+                e.preventDefault();
+                window.open(window.activeGoogleFormUrl, '_blank', 'noopener,noreferrer');
+            }
+        };
+
+        window.toggleEmbeddedGoogleForm = function() {
+            const container = document.getElementById('embedded-gform-container');
+            const label = document.getElementById('toggle-embed-label');
+            const iframe = document.getElementById('gform-iframe');
+
+            isEmbedOpen = !isEmbedOpen;
+            if (isEmbedOpen) {
+                if (window.activeGoogleFormUrl) {
+                    iframe.src = formatGoogleFormEmbedUrl(window.activeGoogleFormUrl);
+                }
+                container.classList.remove('hidden');
+                label.textContent = 'Hide Embedded Form';
+            } else {
+                container.classList.add('hidden');
+                label.textContent = 'Fill Form Right Here';
+            }
+        };
+
+        // Strict Firestore Paths (Following Rule 1)
+        const registrationsCol = db ? collection(db, 'artifacts', appId, 'public', 'data', 'registrations') : null;
+        const reviewsCol = db ? collection(db, 'artifacts', appId, 'public', 'data', 'reviews') : null;
+        const settingsDocRef = db ? doc(db, 'artifacts', appId, 'public', 'data', 'config', 'workshopSettings') : null;
+        const ownerLockDocRef = db ? doc(db, 'artifacts', appId, 'public', 'data', 'config', 'ownerLock') : null;
+
+        // -----------------------------------------------------------------
+        // 1. INITIALIZE AUTHENTICATION & DATA LISTENERS
+        // -----------------------------------------------------------------
+        async function initApp() {
+            // Render default reviews immediately so standalone hosting always displays content
+            renderPublicReviews();
+            applyCourseSettingsToPublicUI();
+
+            try {
+                // Check URL hash on load
+                if (window.location.hash === '#admin') {
+                    showAdminContainerOnly();
+                }
+
+                if (!auth) return;
+
+                // Perform initial auth if no user is signed in yet
+                if (!auth.currentUser) {
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+                }
+            } catch (err) {
+                console.error('Auth initialization warning:', err);
+            }
+        }
+
+        // Listen to Auth State Changes
+        if (auth) {
+            onAuthStateChanged(auth, async (user) => {
+                currentUser = user;
+                if (!user) return;
+
+                // Start real-time listeners once authenticated
+                setupPublicListeners();
+                await evaluateOwnerAccess(user);
+            });
+        }
+
+        // -----------------------------------------------------------------
+        // 2. STRICT OWNER ACCESS EVALUATION
+        // -----------------------------------------------------------------
+        async function evaluateOwnerAccess(user) {
+            // Anonymous users are public students—never owners
+            if (user.isAnonymous) {
+                isVerifiedOwner = false;
+                updateAdminGateUI();
+                return;
+            }
+
+            try {
+                const lockSnap = await getDoc(ownerLockDocRef);
+                
+                if (!lockSnap.exists()) {
+                    // First real (non-anonymous) owner login claims the database lock permanently
+                    const lockPayload = {
+                        ownerUid: user.uid,
+                        ownerEmail: user.email || 'Authorized Owner',
+                        claimedAt: new Date().toISOString()
+                    };
+                    await setDoc(ownerLockDocRef, lockPayload);
+                    ownerLockData = lockPayload;
+                    isVerifiedOwner = true;
+                    window.showToast('Owner lock claimed! Welcome, Achary Rohit Sharma.', 'success');
+                } else {
+                    ownerLockData = lockSnap.data();
+                    // Verify matching UID or Email
+                    const uidMatches = ownerLockData.ownerUid === user.uid;
+                    const emailMatches = user.email && ownerLockData.ownerEmail && 
+                                         user.email.toLowerCase() === ownerLockData.ownerEmail.toLowerCase();
+                    isVerifiedOwner = Boolean(uidMatches || emailMatches);
+                }
+            } catch (err) {
+                console.error('Error verifying owner lock:', err);
+                isVerifiedOwner = false;
+            }
+
+            updateAdminGateUI();
+            if (isVerifiedOwner) {
+                setupAdminDatabaseListeners();
+            }
+        }
+
+        function updateAdminGateUI() {
+            const logoutBtn = document.getElementById('admin-logout-btn');
+            const loginScreen = document.getElementById('admin-login-screen');
+            const deniedScreen = document.getElementById('admin-denied-screen');
+            const dashboardContent = document.getElementById('admin-dashboard-content');
+
+            if (isVerifiedOwner) {
+                logoutBtn.classList.remove('hidden');
+                logoutBtn.classList.add('flex');
+                
+                loginScreen.classList.add('hidden');
+                deniedScreen.classList.add('hidden');
+                dashboardContent.classList.remove('hidden');
+
+                const displayIdentity = currentUser?.email || currentUser?.uid || 'Achary Rohit Sharma';
+                document.getElementById('owner-badge-email').textContent = displayIdentity;
+                document.getElementById('settings-owner-uid').textContent = ownerLockData?.ownerUid || currentUser?.uid;
+                document.getElementById('settings-owner-email').textContent = ownerLockData?.ownerEmail || displayIdentity;
+            } else if (currentUser && !currentUser.isAnonymous) {
+                // Signed in with a non-anonymous account that is NOT the owner -> Access Denied
+                logoutBtn.classList.remove('hidden');
+                logoutBtn.classList.add('flex');
+
+                loginScreen.classList.add('hidden');
+                dashboardContent.classList.add('hidden');
+                deniedScreen.classList.remove('hidden');
+                document.getElementById('denied-user-info').textContent = 
+                    `Signed in as: ${currentUser.email || 'Unknown'} (UID: ${currentUser.uid})`;
+            } else {
+                // Not logged in as owner yet -> Show Login Gate
+                logoutBtn.classList.add('hidden');
+
+                deniedScreen.classList.add('hidden');
+                dashboardContent.classList.add('hidden');
+                loginScreen.classList.remove('hidden');
+            }
+        }
+
+        // -----------------------------------------------------------------
+        // 3. REAL-TIME FIRESTORE LISTENERS (PUBLIC + ADMIN)
+        // -----------------------------------------------------------------
+        let publicListenersStarted = false;
+        function setupPublicListeners() {
+            if (publicListenersStarted || !currentUser) return;
+            publicListenersStarted = true;
+
+            // Listen to Course Settings
+            onSnapshot(settingsDocRef, (snap) => {
+                if (snap.exists()) {
+                    const data = snap.data();
+                    courseSettings.regOpen = data.regOpen !== false;
+                    courseSettings.waGroupLink = data.waGroupLink || '';
+                    courseSettings.googleFormLink = data.googleFormLink || DEFAULT_GOOGLE_FORM_URL;
+                    courseSettings.googleSheetLink = data.googleSheetLink || '';
+                } else {
+                    courseSettings.googleFormLink = DEFAULT_GOOGLE_FORM_URL;
+                }
+                applyCourseSettingsToPublicUI();
+            }, (err) => console.error('Settings snapshot error:', err));
+
+            // Listen to Public Reviews
+            onSnapshot(reviewsCol, (snapshot) => {
+                dbReviews = [];
+                snapshot.forEach(docSnap => {
+                    dbReviews.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                // Sort newest first in JS memory (Rule 2)
+                dbReviews.sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+                renderPublicReviews();
+                if (isVerifiedOwner) renderAdminReviews();
+            }, (err) => console.error('Reviews snapshot error:', err));
+        }
+
+        let adminListenersStarted = false;
+        function setupAdminDatabaseListeners() {
+            if (adminListenersStarted || !currentUser || !isVerifiedOwner) return;
+            adminListenersStarted = true;
+
+            // Real-time Registrations Listener (Owner Only)
+            onSnapshot(registrationsCol, (snapshot) => {
+                allRegistrations = [];
+                snapshot.forEach(docSnap => {
+                    allRegistrations.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                // Sort newest registrations first in JS memory
+                allRegistrations.sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+                
+                updateAdminStats();
+                renderAdminTable();
+            }, (err) => {
+                console.error('Registrations snapshot error:', err);
+                window.showToast('Database sync warning. Please refresh.', 'info');
+            });
+        }
+
+        // -----------------------------------------------------------------
+        // 4. PUBLIC STUDENT REGISTRATION HANDLER (SAVES TO FIRESTORE)
+        // -----------------------------------------------------------------
+        window.handleRegistration = async function(e) {
+            e.preventDefault();
+            if (!currentUser) {
+                window.showToast('Connecting to server, please try again in a second...', 'info');
+                return;
+            }
+
+            const submitBtn = document.getElementById('reg-submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Saving Registration...</span>';
+
+            const name = document.getElementById('reg-name').value.trim();
+            const age = Number(document.getElementById('reg-age').value);
+            const phone = document.getElementById('reg-phone').value.trim();
+            const email = document.getElementById('reg-email').value.trim();
+            const city = document.getElementById('reg-city').value.trim();
+            const level = document.getElementById('reg-level').value;
+            const goal = document.getElementById('reg-goal').value.trim();
+
+            const record = {
+                name,
+                age,
+                phone,
+                email,
+                city,
+                level,
+                goal,
+                status: 'Pending',
+                createdAt: new Date().toISOString()
+            };
+
+            try {
+                const docRef = await addDoc(registrationsCol, record);
+                const shortTicket = 'KSA-' + docRef.id.slice(0, 6).toUpperCase();
+
+                const summary = `नमो नमः Achary Rohit Sharma ji! 🙏
+My registration for *मम भाषा संस्कृतम्* (Kinchit Samskritam Api) is confirmed.
+
+• *Pass ID:* ${shortTicket}
+• *Name:* ${name} (Age: ${age})
+• *City:* ${city}
+• *WhatsApp:* ${phone}
+• *Level:* ${level}
+• *Batch:* 1st – 15th Dec 2026 (7:00 – 8:00 PM IST)`;
+
+                document.getElementById('reg-ticket-id').textContent = shortTicket;
+                document.getElementById('reg-summary-text').textContent = summary;
+                
+                // Show WhatsApp group button if owner configured one
+                const waGroupBtn = document.getElementById('join-wa-group-btn');
+                if (courseSettings.waGroupLink) {
+                    waGroupBtn.href = courseSettings.waGroupLink;
+                    waGroupBtn.classList.remove('hidden');
+                    waGroupBtn.classList.add('inline-flex');
+                } else {
+                    waGroupBtn.classList.add('hidden');
+                }
+
+                document.getElementById('registration-result').classList.remove('hidden');
+                window.showToast('Registration saved successfully! Welcome to the batch.', 'success');
+            } catch (err) {
+                console.error('Registration save failed:', err);
+                window.showToast('Could not save registration. Please check your connection.', 'info');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> <span>Submit Registration</span>';
+            }
+        };
+
+        // -----------------------------------------------------------------
+        // 5. PUBLIC & ADMIN REVIEWS RENDERING & SUBMISSION
+        // -----------------------------------------------------------------
+        function renderPublicReviews() {
+            const container = document.getElementById('reviews-container');
+            const approvedDbReviews = dbReviews.filter(r => r.approved === true);
+            const combined = [...approvedDbReviews, ...DEFAULT_REVIEWS];
+            
+            const filtered = currentReviewFilter === 'all' 
+                ? combined 
+                : combined.filter(r => r.role === currentReviewFilter);
+
+            container.innerHTML = filtered.map(rev => {
+                const initials = rev.name.split(' ').map(n => n[0]).join('').slice(0, 2).toUpperCase();
+                return `
+                    <div class="review-card bg-white rounded-3xl p-6 gold-border-glow card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="text-goldAccent text-sm">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-terracotta bg-terracotta/10 px-2.5 py-0.5 rounded-full">${escapeHtml(rev.badge || 'Learner')}</span>
+                            </div>
+                            <p class="text-sm text-earthLight leading-relaxed italic">
+                                "${escapeHtml(rev.text)}"
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 mt-5 pt-4 border-t border-saffron/15">
+                            <div class="w-10 h-10 rounded-full bg-earth text-goldAccent font-bold flex items-center justify-center text-sm shrink-0">
+                                ${escapeHtml(initials)}
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-earth">${escapeHtml(rev.name)}</div>
+                                <div class="text-xs text-earthLight">${escapeHtml(rev.city)} • Verified Learner</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        window.filterReviews = function(role) {
+            currentReviewFilter = role;
+            document.querySelectorAll('.rev-filter-btn').forEach(btn => {
+                if (btn.dataset.rev === role) {
+                    btn.classList.remove('bg-white', 'text-earth', 'border', 'border-saffron/30');
+                    btn.classList.add('bg-terracotta', 'text-white');
+                } else {
+                    btn.classList.remove('bg-terracotta', 'text-white');
+                    btn.classList.add('bg-white', 'text-earth', 'border', 'border-saffron/30');
+                }
+            });
+            renderPublicReviews();
+        };
+
+        window.openReviewModal = function(isAdminAdd = false) {
+            document.getElementById('rev-is-admin').value = isAdminAdd ? 'true' : 'false';
+            document.getElementById('review-modal').classList.remove('hidden');
+            document.getElementById('review-modal').classList.add('flex');
+        };
+
+        window.closeReviewModal = function() {
+            document.getElementById('review-modal').classList.add('hidden');
+            document.getElementById('review-modal').classList.remove('flex');
+        };
+
+        window.submitNewReview = async function(e) {
+            e.preventDefault();
+            if (!currentUser) return;
+
+            const isAdminAdd = document.getElementById('rev-is-admin').value === 'true' && isVerifiedOwner;
+            const payload = {
+                name: document.getElementById('rev-name').value.trim(),
+                city: document.getElementById('rev-city').value.trim(),
+                role: document.getElementById('rev-role').value,
+                badge: document.getElementById('rev-badge').value.trim(),
+                text: document.getElementById('rev-text').value.trim(),
+                approved: isAdminAdd, // Student submissions await owner approval in Admin Panel
+                createdAt: new Date().toISOString()
+            };
+
+            try {
+                await addDoc(reviewsCol, payload);
+                e.target.reset();
+                window.closeReviewModal();
+                window.showToast(
+                    isAdminAdd ? 'Review published directly to landing page!' : 'Thank you! Your review has been sent to Achary ji for approval.',
+                    'success'
+                );
+            } catch (err) {
+                console.error('Review submit error:', err);
+                window.showToast('Unable to submit review right now.', 'info');
+            }
+        };
+
+        // -----------------------------------------------------------------
+        // 6. OWNER AUTHENTICATION ACTIONS (GOOGLE / EMAIL)
+        // -----------------------------------------------------------------
+        window.signInWithGoogleOwner = async function() {
+            try {
+                const provider = new GoogleAuthProvider();
+                await signInWithPopup(auth, provider);
+            } catch (err) {
+                console.error('Google Sign-In error:', err);
+                window.showToast('Google sign-in popup closed or blocked. You can also use Owner Email/Password below.', 'info');
+            }
+        };
+
+        window.signInWithEmailOwner = async function(e) {
+            e.preventDefault();
+            const email = document.getElementById('admin-email-input').value.trim();
+            const pass = document.getElementById('admin-pass-input').value;
+
+            try {
+                await signInWithEmailAndPassword(auth, email, pass);
+            } catch (err) {
+                // If no owner lock exists yet and user doesn't exist, allow first-time owner account creation
+                try {
+                    const lockSnap = await getDoc(ownerLockDocRef);
+                    if (!lockSnap.exists() && (err.code === 'auth/user-not-found' || err.code === 'auth/invalid-credential')) {
+                        await createUserWithEmailAndPassword(auth, email, pass);
+                        return;
+                    }
+                } catch (innerErr) {
+                    console.error('Owner creation check failed:', innerErr);
+                }
+                window.showToast('Invalid owner email or password.', 'info');
+            }
+        };
+
+        window.adminSignOut = async function() {
+            try {
+                await signOut(auth);
+                isVerifiedOwner = false;
+                adminListenersStarted = false;
+                await signInAnonymously(auth);
+                window.showToast('Signed out of Admin Portal.', 'success');
+            } catch (err) {
+                console.error('Sign out error:', err);
+            }
+        };
+
+        // -----------------------------------------------------------------
+        // 7. ADMIN DASHBOARD TABLE, WHATSAPP ACTION & CSV EXPORT
+        // -----------------------------------------------------------------
+        function updateAdminStats() {
+            document.getElementById('stat-total-regs').textContent = allRegistrations.length;
+            document.getElementById('stat-confirmed-regs').textContent = allRegistrations.filter(r => r.status === 'Confirmed').length;
+            document.getElementById('stat-pending-regs').textContent = allRegistrations.filter(r => r.status === 'Pending').length;
+            document.getElementById('stat-total-reviews').textContent = dbReviews.length + DEFAULT_REVIEWS.length;
+        }
+
+        window.renderAdminTable = function() {
+            if (!isVerifiedOwner) return;
+            const tbody = document.getElementById('admin-registrations-tbody');
+            const query = (document.getElementById('admin-search-input').value || '').toLowerCase();
+            const statusFilter = document.getElementById('admin-status-filter').value;
+            const levelFilter = document.getElementById('admin-level-filter').value;
+
+            const filtered = allRegistrations.filter(reg => {
+                const matchesQuery = !query || 
+                    (reg.name || '').toLowerCase().includes(query) ||
+                    (reg.phone || '').toLowerCase().includes(query) ||
+                    (reg.city || '').toLowerCase().includes(query);
+                const matchesStatus = statusFilter === 'all' || reg.status === statusFilter;
+                const matchesLevel = levelFilter === 'all' || reg.level === levelFilter;
+                return matchesQuery && matchesStatus && matchesLevel;
+            });
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-10 text-center text-earthLight">No matching student registrations found.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map(reg => {
+                const cleanPhone = (reg.phone || '').replace(/[^0-9]/g, '');
+                const waPhone = cleanPhone.length === 10 ? '91' + cleanPhone : cleanPhone;
+                const waText = encodeURIComponent(`नमो नमः ${reg.name} जी! 🙏\nWelcome to *मम भाषा संस्कृतम्* (10-Day Sanskrit Course: 3rd–12th Dec 2026, 7–8 PM IST) by Achary Rohit Sharma, किञ्चित् संस्कृतम् अपि.`);
+                
+                const statusColors = {
+                    'Confirmed': 'bg-green-100 text-green-800 border-green-200',
+                    'Contacted': 'bg-blue-100 text-blue-800 border-blue-200',
+                    'Pending': 'bg-amber-100 text-amber-800 border-amber-200'
+                };
+                const badgeClass = statusColors[reg.status] || statusColors['Pending'];
+                const regDate = reg.createdAt ? new Date(reg.createdAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) : '';
+
+                return `
+                    <tr class="hover:bg-parchment/60 transition-colors">
+                        <td class="py-3.5 px-4">
+                            <div class="font-bold text-earth">${escapeHtml(reg.name)} <span class="text-xs font-normal text-earthLight">(${escapeHtml(String(reg.age))} yrs)</span></div>
+                            <div class="text-xs text-earthLight mt-0.5 line-clamp-1">${escapeHtml(reg.goal || 'No extra message')}</div>
+                            <div class="text-[10px] text-saffron font-semibold mt-0.5">Registered: ${regDate}</div>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <div class="font-mono text-xs font-bold text-earth">${escapeHtml(reg.phone)}</div>
+                            <div class="text-xs text-earthLight">${escapeHtml(reg.email || '—')}</div>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <div class="text-xs font-semibold text-earth">${escapeHtml(reg.city)}</div>
+                            <span class="inline-block mt-1 text-[11px] px-2 py-0.5 rounded bg-parchmentDark text-earthLight">${escapeHtml(reg.level)}</span>
+                        </td>
+                        <td class="py-3.5 px-4">
+                            <select onchange="updateStudentStatus('${reg.id}', this.value)" class="text-xs font-bold px-2.5 py-1.5 rounded-lg border ${badgeClass} focus:outline-none cursor-pointer">
+                                <option value="Pending" ${reg.status === 'Pending' ? 'selected' : ''}>Pending</option>
+                                <option value="Contacted" ${reg.status === 'Contacted' ? 'selected' : ''}>Contacted</option>
+                                <option value="Confirmed" ${reg.status === 'Confirmed' ? 'selected' : ''}>Confirmed</option>
+                            </select>
+                        </td>
+                        <td class="py-3.5 px-4 text-right">
+                            <div class="inline-flex items-center gap-1.5">
+                                <a href="https://wa.me/${waPhone}?text=${waText}" target="_blank" rel="noopener noreferrer" title="Message on WhatsApp" class="w-8 h-8 rounded-lg bg-green-600 hover:bg-green-700 text-white flex items-center justify-center transition-colors">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+                                <button onclick="openEditStudentModal('${reg.id}')" title="Edit Record" class="w-8 h-8 rounded-lg bg-parchmentDark hover:bg-saffron/30 text-earth flex items-center justify-center transition-colors">
+                                    <i class="fa-solid fa-pen text-xs"></i>
+                                </button>
+                                <button onclick="deleteStudentRecord('${reg.id}')" title="Delete Record" class="w-8 h-8 rounded-lg bg-red-50 hover:bg-red-100 text-red-600 flex items-center justify-center transition-colors">
+                                    <i class="fa-solid fa-trash text-xs"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        };
+
+        window.updateStudentStatus = async function(id, newStatus) {
+            if (!isVerifiedOwner) return;
+            try {
+                await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'registrations', id), { status: newStatus });
+                window.showToast(`Status updated to ${newStatus}`, 'success');
+            } catch (err) {
+                console.error('Status update error:', err);
+            }
+        };
+
+        window.deleteStudentRecord = async function(id) {
+            if (!isVerifiedOwner) return;
+            try {
+                await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'registrations', id));
+                window.showToast('Student record removed from database.', 'success');
+            } catch (err) {
+                console.error('Delete error:', err);
+            }
+        };
+
+        // Manual Add / Edit Student Modal Controls
+        window.openManualStudentModal = function() {
+            document.getElementById('manual-modal-title').textContent = 'Add Student Record';
+            document.getElementById('edit-student-id').value = '';
+            document.getElementById('m-name').value = '';
+            document.getElementById('m-age').value = '';
+            document.getElementById('m-phone').value = '';
+            document.getElementById('m-city').value = '';
+            document.getElementById('m-status').value = 'Confirmed';
+            document.getElementById('m-level').value = 'Complete Beginner';
+            document.getElementById('m-goal').value = '';
+            document.getElementById('manual-student-modal').classList.remove('hidden');
+            document.getElementById('manual-student-modal').classList.add('flex');
+        };
+
+        window.openEditStudentModal = function(id) {
+            const reg = allRegistrations.find(r => r.id === id);
+            if (!reg) return;
+            document.getElementById('manual-modal-title').textContent = 'Edit Student Record';
+            document.getElementById('edit-student-id').value = reg.id;
+            document.getElementById('m-name').value = reg.name || '';
+            document.getElementById('m-age').value = reg.age || 18;
+            document.getElementById('m-phone').value = reg.phone || '';
+            document.getElementById('m-city').value = reg.city || '';
+            document.getElementById('m-status').value = reg.status || 'Pending';
+            document.getElementById('m-level').value = reg.level || 'Complete Beginner';
+            document.getElementById('m-goal').value = reg.goal || '';
+            document.getElementById('manual-student-modal').classList.remove('hidden');
+            document.getElementById('manual-student-modal').classList.add('flex');
+        };
+
+        window.closeManualStudentModal = function() {
+            document.getElementById('manual-student-modal').classList.add('hidden');
+            document.getElementById('manual-student-modal').classList.remove('flex');
+        };
+
+        window.saveManualStudent = async function(e) {
+            e.preventDefault();
+            if (!isVerifiedOwner) return;
+
+            const editId = document.getElementById('edit-student-id').value;
+            const payload = {
+                name: document.getElementById('m-name').value.trim(),
+                age: Number(document.getElementById('m-age').value),
+                phone: document.getElementById('m-phone').value.trim(),
+                city: document.getElementById('m-city').value.trim(),
+                status: document.getElementById('m-status').value,
+                level: document.getElementById('m-level').value,
+                goal: document.getElementById('m-goal').value.trim()
+            };
+
+            try {
+                if (editId) {
+                    await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'registrations', editId), payload);
+                    window.showToast('Student record updated!', 'success');
+                } else {
+                    payload.createdAt = new Date().toISOString();
+                    await addDoc(registrationsCol, payload);
+                    window.showToast('New student added to database!', 'success');
+                }
+                window.closeManualStudentModal();
+            } catch (err) {
+                console.error('Save student error:', err);
+            }
+        };
+
+        // Export Registrations to CSV / Excel
+        window.exportRegistrationsCSV = function() {
+            if (!isVerifiedOwner || allRegistrations.length === 0) {
+                window.showToast('No registrations available to export yet.', 'info');
+                return;
+            }
+
+            const headers = ['Name', 'Age', 'WhatsApp', 'Email', 'City', 'Sanskrit Level', 'Status', 'Purpose', 'Registered At'];
+            const rows = allRegistrations.map(r => [
+                r.name, r.age, r.phone, r.email || '', r.city, r.level, r.status, r.goal || '', r.createdAt || ''
+            ].map(val => `"${String(val).replace(/"/g, '""')}"`).join(','));
+
+            const csvContent = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            
+            const link = document.createElement('a');
+            link.href = url;
+            link.setAttribute('download', `Kinchit_Samskritam_Registrations_${new Date().toISOString().slice(0,10)}.csv`);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+            window.showToast('CSV exported for Excel!', 'success');
+        };
+
+        // Admin Reviews Manager
+        function renderAdminReviews() {
+            if (!isVerifiedOwner) return;
+            const list = document.getElementById('admin-reviews-list');
+            updateAdminStats();
+
+            if (dbReviews.length === 0) {
+                list.innerHTML = `<div class="col-span-full bg-white rounded-2xl p-6 text-center text-sm text-earthLight gold-border-glow">No new student-submitted reviews in the database yet. Default verified reviews are currently active on the public page.</div>`;
+                return;
+            }
+
+            list.innerHTML = dbReviews.map(rev => `
+                <div class="bg-white rounded-2xl p-5 gold-border-glow flex flex-col justify-between gap-3">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <div>
+                                <span class="font-bold text-earth text-sm">${escapeHtml(rev.name)}</span>
+                                <span class="text-xs text-earthLight"> • ${escapeHtml(rev.city)} (${escapeHtml(rev.badge)})</span>
+                            </div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${rev.approved ? 'bg-green-100 text-green-800' : 'bg-amber-100 text-amber-800'}">
+                                ${rev.approved ? 'Published' : 'Pending Approval'}
+                            </span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-earthLight italic">"${escapeHtml(rev.text)}"</p>
+                    </div>
+                    <div class="flex items-center justify-end gap-2 pt-2 border-t border-saffron/15">
+                        <button onclick="toggleReviewApproval('${rev.id}', ${!rev.approved})" class="px-3 py-1.5 rounded-lg text-xs font-bold ${rev.approved ? 'bg-amber-100 text-amber-900' : 'bg-green-600 text-white'}">
+                            ${rev.approved ? 'Hide from Public' : 'Approve & Publish'}
+                        </button>
+                        <button onclick="deleteDbReview('${rev.id}')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-red-50 text-red-600 hover:bg-red-100">
+                            Delete
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.toggleReviewApproval = async function(id, approvedState) {
+            if (!isVerifiedOwner) return;
+            await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'reviews', id), { approved: approvedState });
+            window.showToast(approvedState ? 'Review published!' : 'Review hidden.', 'success');
+        };
+
+        window.deleteDbReview = async function(id) {
+            if (!isVerifiedOwner) return;
+            await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'reviews', id));
+            window.showToast('Review deleted.', 'success');
+        };
+
+        // Save Course Settings
+        window.saveCourseSettings = async function(e) {
+            e.preventDefault();
+            if (!isVerifiedOwner) return;
+
+            const gformVal = document.getElementById('setting-gform-link').value.trim();
+            const gsheetVal = document.getElementById('setting-gsheet-link').value.trim();
+            const waVal = document.getElementById('setting-wa-link').value.trim();
+
+            const payload = {
+                regOpen: document.getElementById('setting-reg-open').checked,
+                googleFormLink: gformVal,
+                googleSheetLink: gsheetVal,
+                waGroupLink: waVal,
+                updatedAt: new Date().toISOString()
+            };
+
+            try {
+                await setDoc(settingsDocRef, payload, { merge: true });
+                window.showToast('Google Form & Batch settings saved live!', 'success');
+            } catch (err) {
+                console.error('Settings save error:', err);
+            }
+        };
+
+        // -----------------------------------------------------------------
+        // 8. SPA ROUTING BETWEEN PUBLIC LANDING PAGE & ADMIN PORTAL
+        // -----------------------------------------------------------------
+        function showAdminContainerOnly() {
+            document.getElementById('public-view').classList.add('hidden');
+            document.getElementById('admin-view').classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        window.switchToAdminView = function() {
+            window.location.hash = 'admin';
+            showAdminContainerOnly();
+            updateAdminGateUI();
+        };
+
+        window.switchToPublicView = function() {
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+            document.getElementById('admin-view').classList.add('hidden');
+            document.getElementById('public-view').classList.remove('hidden');
+            window.scrollTo(0, 0);
+        };
+
+        window.switchAdminTab = function(tabName) {
+            document.querySelectorAll('.admin-nav-tab').forEach(btn => {
+                if (btn.dataset.admintab === tabName) {
+                    btn.classList.remove('bg-white', 'text-earth', 'border', 'border-saffron/30');
+                    btn.classList.add('bg-earth', 'text-parchment', 'shadow-sm');
+                } else {
+                    btn.classList.remove('bg-earth', 'text-parchment', 'shadow-sm');
+                    btn.classList.add('bg-white', 'text-earth', 'border', 'border-saffron/30');
+                }
+            });
+
+            document.getElementById('admin-tab-registrations').classList.add('hidden');
+            document.getElementById('admin-tab-reviews').classList.add('hidden');
+            document.getElementById('admin-tab-settings').classList.add('hidden');
+            document.getElementById('admin-tab-' + tabName).classList.remove('hidden');
+        };
+
+        window.addEventListener('hashchange', () => {
+            if (window.location.hash === '#admin') {
+                showAdminContainerOnly();
+                updateAdminGateUI();
+            } else if (!window.location.hash) {
+                window.switchToPublicView();
+            }
+        });
+
+        // HTML Escaping Utility
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        // Start Application
+        initApp();
+    </script>
+
+    <!-- Non-Module UI Helpers (Toast, Clipboard Copy, Activity Tabs) -->
+    <script>
+        window.showToast = function(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            const bgClass = type === 'success' ? 'bg-earth text-parchment border-goldAccent' : 'bg-terracotta text-white border-white/20';
+            const icon = type === 'success' ? 'fa-circle-check text-goldAccent' : 'fa-circle-info text-white';
+            
+            toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3.5 rounded-2xl shadow-xl border ${bgClass} text-sm font-medium transform transition-all duration-300 translate-y-2 opacity-0`;
+            toast.innerHTML = `<i class="fa-solid ${icon} text-lg shrink-0"></i><span>${message}</span>`;
+            
+            container.appendChild(toast);
+            requestAnimationFrame(() => toast.classList.remove('translate-y-2', 'opacity-0'));
+            setTimeout(() => {
+                toast.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        };
+
+        function fallbackCopyText(text, successMsg) {
+            const textArea = document.createElement('textarea');
+            textArea.value = text;
+            textArea.style.position = 'fixed';
+            textArea.style.left = '-9999px';
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+
+            try {
+                if (document.execCommand('copy')) {
+                    window.showToast(successMsg, 'success');
+                }
+            } catch (err) {
+                window.showToast('Unable to copy automatically.', 'info');
+            }
+            document.body.removeChild(textArea);
+        }
+
+        function copyInviteMessage() {
+            const registrationTarget = window.activeGoogleFormUrl || (window.location.origin + window.location.pathname + '#register');
+            const inviteText = `🙏 *नमो नमः! मम भाषा संस्कृतम्* 🙏
+*किञ्चित् संस्कृतम् अपि*
+
+Join our *10-Day Live Interactive Sanskrit Course* with *Achary Rohit Sharma* (1800+ Students Taught)!
+
+📅 *Dates:* 3rd December – 12th December 2026 (10 Days)
+⏰ *Time:* 7:00 PM – 8:00 PM IST (55 Mins Daily)
+❄️ *Winter Offer Fee:* ~₹2500~ *₹1699 Only*
+👤 *Eligibility:* Ages 12+ Years (Beginners Friendly)
+📱 *WhatsApp Contact:* +91 9805948884
+
+✨ *What We Will Do:*
+• Daily Spoken Sanskrit Practice
+• Storytelling (कथाकथनम्) & Shloka Recitations
+• Melodious Sanskrit Songs & Fun Jokes
+• Recordings of all 10 sessions, PDFs, Worksheets & Book Recommendations
+
+🔗 *Register Now:*
+${registrationTarget}
+
+🇮🇳 _Contribute to the Growth of Indian Culture — Declare 'Sanskrit' as Your Mother Tongue in Census 2027!_`;
+
+            fallbackCopyText(inviteText, 'WhatsApp Invite with updated details copied!');
+        }
+
+        function copyGoogleFormLink() {
+            if (!window.activeGoogleFormUrl) {
+                window.showToast('Google Form link not configured yet.', 'info');
+                return;
+            }
+            fallbackCopyText(window.activeGoogleFormUrl, 'Google Form registration link copied!');
+        }
+
+        function copyPageLink() {
+            fallbackCopyText(window.location.origin + window.location.pathname, 'Website link copied to clipboard!');
+        }
+
+        function openShareModal() {
+            const modal = document.getElementById('share-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeShareModal() {
+            const modal = document.getElementById('share-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function selectActivity(category) {
+            document.querySelectorAll('.activity-tab').forEach(btn => {
+                if (btn.dataset.tab === category) {
+                    btn.classList.remove('bg-white', 'text-earth', 'border', 'border-saffron/30');
+                    btn.classList.add('bg-earth', 'text-parchment', 'shadow-sm');
+                } else {
+                    btn.classList.remove('bg-earth', 'text-parchment', 'shadow-sm');
+                    btn.classList.add('bg-white', 'text-earth', 'border', 'border-saffron/30');
+                }
+            });
+
+            document.querySelectorAll('.activity-card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        function copyRegistrationSummary() {
+            const text = document.getElementById('reg-summary-text').textContent;
+            fallbackCopyText(text, 'Your registration pass has been copied!');
+        }
+
+        function resetRegistration() {
+            document.getElementById('registration-form').reset();
+            document.getElementById('registration-result').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
